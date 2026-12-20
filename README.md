@@ -4,7 +4,13 @@ Script Wars 2026 · Task 03 · Pure vanilla HTML, CSS and JavaScript. No librari
 
 **Live demo:** https://mayurvs-codes.github.io/scriptwars-portaltab/  
 
-![Screenshot](docs/screenshot.png)
+**Screenshots** (two real browser windows, the right one 60 px lower; the ball is currently in the right window):
+
+| Left window | Right window |
+|---|---|
+| ![Left window](docs/window-left.png) | ![Right window](docs/window-right.png) |
+
+Tested with two real windows at different screen positions: a ball released at y=300 in the lower window entered the other window at exactly y=360, the same physical screen position.
 
 
 ## How to try it
