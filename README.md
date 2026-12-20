@@ -2,8 +2,10 @@
 
 Script Wars 2026 · Task 03 · Pure vanilla HTML, CSS and JavaScript. No libraries, no physics engine.
 
-**Live demo:** _add URL after deploy_  
-**Screenshots / recording:** see `docs/`
+**Live demo:** https://mayurvs-codes.github.io/scriptwars-portaltab/  
+
+![Screenshot](docs/screenshot.png)
+
 
 ## How to try it
 1. Open the live URL in a browser window.
