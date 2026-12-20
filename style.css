@@ -1,0 +1,39 @@
+:root {
+  --bg: #070b16;
+  --ink: #dff3ff;
+  --muted: #7f93ad;
+  --cyan: #00e5ff;
+  --green: #39ff9a;
+  --warn: #ffb020;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+html { color-scheme: dark; }
+
+#stage { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; touch-action: none; cursor: grab; }
+#stage.held { cursor: grabbing; }
+
+/* Portal edges: dark and thin when it is a wall, glowing when a neighbour window is attached. */
+.edge { position: fixed; top: 0; bottom: 0; width: 6px; pointer-events: none; background: #162036; transition: background .25s, box-shadow .25s, width .25s; }
+.edge.left { left: 0; }
+.edge.right { right: 0; }
+.edge.open { width: 10px; background: var(--cyan); }
+.edge.left.open { box-shadow: 0 0 28px 10px rgba(0, 229, 255, .55), inset 0 0 12px rgba(255, 255, 255, .5); }
+.edge.right.open { box-shadow: 0 0 28px 10px rgba(0, 229, 255, .55), inset 0 0 12px rgba(255, 255, 255, .5); }
+
+.hud { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); width: min(360px, calc(100vw - 48px)); padding: .75rem .9rem; background: rgba(10, 16, 32, .82); border: 1px solid #22304d; border-radius: 12px; backdrop-filter: blur(6px); z-index: 2; }
+h1 { margin: 0 0 .4rem; font-size: 1.2rem; letter-spacing: -0.01em; }
+h1 span { color: var(--cyan); }
+dl { margin: 0; display: grid; gap: .15rem; }
+dl div { display: flex; justify-content: space-between; gap: 1rem; }
+dt { color: var(--muted); }
+dd { margin: 0; font: 600 .85rem ui-monospace, Consolas, monospace; text-align: right; }
+dd.ok { color: var(--green); }
+dd.open { color: var(--cyan); }
+.hint { margin: .5rem 0; color: var(--muted); font-size: .8rem; }
+button { width: 100%; padding: .5rem .8rem; background: #14213d; color: var(--ink); border: 1px solid #2b3d63; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { border-color: var(--cyan); }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { .edge { transition: none; } }

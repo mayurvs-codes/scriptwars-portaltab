@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortalTab — Cross-Window Physics Handoff</title>
+  <meta name="description" content="A ball that travels between two browser windows placed side by side.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0f1e'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%2300e5ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Physics playground. Drag the ball and release to flick it." role="img"></canvas>
+  <div id="edge-left" class="edge left" aria-hidden="true"></div>
+  <div id="edge-right" class="edge right" aria-hidden="true"></div>
+
+  <aside class="hud" aria-label="Status">
+    <h1>Portal<span>Tab</span></h1>
+    <dl>
+      <div><dt>Window</dt><dd id="hud-id">…</dd></div>
+      <div><dt>Peers</dt><dd id="hud-peers">searching…</dd></div>
+      <div><dt>Left edge</dt><dd id="hud-left">wall</dd></div>
+      <div><dt>Right edge</dt><dd id="hud-right">wall</dd></div>
+      <div><dt>Ball</dt><dd id="hud-ball">none</dd></div>
+    </dl>
+    <p id="hud-hint" class="hint">Open this page in a second window and place the windows side by side. Then flick the ball at the shared edge.</p>
+    <button type="button" id="spawn">Reset / Spawn ball</button>
+  </aside>
+
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
